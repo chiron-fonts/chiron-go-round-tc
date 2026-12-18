@@ -1,3 +1,8 @@
+v1.012 (2026/12/19)
+====
+- 基於昭源黑體 v2.610 製作，修正 OpenType halt 及 vhal 表中的數值，並增加 palt、vpal、chws 及 vchw 特性。
+- 修正 Book, SemiBold 和 ExtraBold 字重 OS/2 table 中的 weightClass 值。
+
 v1.011 (2026/05/13)
 ====
 - 基於昭源黑體 v2.609 製作。
